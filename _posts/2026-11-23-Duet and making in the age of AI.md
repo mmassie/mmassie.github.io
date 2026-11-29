@@ -17,10 +17,11 @@ I'm calling it **Duet**. It's a Kindle-sized e-ink reader with an MP3 player bui
 
 I wanted a device that:
 
+- **Needs no account.** No marketing emails. No password, validation sms/email, or 2FA. No updated terms and conditions. No ads. No trackers.
 - **Needs no subscription.** You own the books and music on the card. Nothing expires, and nothing gets pulled from your library.
-- **Needs no server.** No account, no cloud, no app. It works the same in ten years as it does today.
+- **Needs no server.** No cloud, no sync app. It works the same in ten years as it does today.
 - **Is open source.** Firmware, case files and wiring are all GPL. If something breaks, you can open it, see how it works and fix it. That's what the right to repair looks like when it's designed in from day one, not fought for later.
-- **Can be upgraded.** The case is parametric, the boards are off-the-shelf, and the code is yours to change.
+- **Can be upgraded.** You pick the size of the SD cards. The case is parametric, the boards are off-the-shelf, and the code is yours to change.
 
 ## How it got made
 
