@@ -3,8 +3,6 @@ layout: post
 tags: project
 image: https://michaelmassie.com/assets/img/duet.jpeg
 ---
-# Duet: a winter build, and what "making" means now
-
 *A book and a music player that fit in one hand.*
 
 'Tis the season for this year's winter project.
