@@ -22,9 +22,9 @@ So the lens became the logo.
 
 ## Getting to simple
 
-The first versions were too literal, with stacked prisms, concentric rings and faceted glass. They were tidy, but they felt cold. I wanted something that looked drawn by a person.
+The first versions were too literal, with stacked prisms, concentric rings and faceted glass. They were tidy, but they felt cold.
 
-What stuck is a wobbly, brush-drawn outline of the lens with a single dot for the lamp. The red and blue slipping out from behind the dot are a nod to what prisms do to light at the edges. I tried adding the facets back in, and a full rainbow, and each time the plain one was better. The only change it needed was a thicker outline.
+The red and blue slipping out from behind the dot are a nod to what prisms do to light at the edges. I tried adding the facets back in, and a full rainbow, and each time the plain one was better. The only change it needed was a thicker outline.
 
 ## The rest of the app followed
 
